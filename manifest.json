@@ -1,0 +1,22 @@
+
+{
+  "name": "Al Barakah Smart Management Hub",
+  "short_name": "Al Barakah",
+  "description": "Personal Life and Business Management App",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f1f5f9",
+  "theme_color": "#0f766e",
+  "lang": "bn",
+
+"icons": [
+  {
+    "src": "./icon.svg",
+    "sizes": "any",
+    "type": "image/svg+xml",
+    "purpose": "any"
+  }
+]
+}
